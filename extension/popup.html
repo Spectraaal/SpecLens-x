@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>SpecLens</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icon128.png" width="32" height="32" alt="">
+  <h1>SpecLens</h1>
+  <span class="version" id="version"></span>
+</header>
+<main>
+  <section aria-labelledby="show">
+    <h2 id="show" data-t="show"></h2>
+    <label class="row">
+      <span class="copy"><span class="name">Feed</span><span class="note" id="feed-note" data-t="feed"></span></span>
+      <input type="checkbox" role="switch" id="feed" aria-label="Feed" aria-describedby="feed-note">
+    </label>
+    <label class="row">
+      <span class="copy"><span class="name">Analytics</span><span class="note" id="analytics-note" data-t="analytics"></span></span>
+      <input type="checkbox" role="switch" id="analytics" aria-label="Analytics" aria-describedby="analytics-note">
+    </label>
+  </section>
+  <fieldset>
+    <legend data-t="tone"></legend>
+    <div class="segments">
+      <label><input type="radio" name="tone" value="native"><span><i class="dot"></i><b data-t="native"></b></span></label>
+      <label><input type="radio" name="tone" value="accent"><span><i class="dot mint"></i><b data-t="accent"></b></span></label>
+    </div>
+    <p class="note" id="tone-note"></p>
+  </fieldset>
+  <fieldset>
+    <legend data-t="lang"></legend>
+    <div class="segments">
+      <label><input type="radio" name="lang" value="auto"><span><b data-t="auto"></b></span></label>
+      <label><input type="radio" name="lang" value="es"><span><b lang="es">Español</b></span></label>
+      <label><input type="radio" name="lang" value="en"><span><b lang="en">English</b></span></label>
+    </div>
+  </fieldset>
+  <p class="status" id="status" role="status"></p>
+</main>
+<footer>
+  <span data-t="local"></span>
+  <a href="https://x.com/spectraaldev" target="_blank" rel="noopener noreferrer">@spectraaldev</a>
+</footer>
+<script src="settings.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

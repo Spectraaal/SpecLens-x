@@ -1,4 +1,4 @@
-# SpecLens 0.5.0 beta
+# SpecLens 0.5.7 Public Beta
 
 [English](#english) · [Español](#español) · [README](../README.md) · [README en español](../README.es.md)
 

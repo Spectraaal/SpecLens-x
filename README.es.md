@@ -6,9 +6,9 @@
 
 SpecLens es una extensión de navegador que enseña cuántas veces se ha guardado un post de X. El número aparece junto al icono del marcador, y X Analytics gana una columna de guardados.
 
-Beta 0.5.0, para Brave y Chrome en escritorio. Hecha por [@spectraaldev](https://x.com/spectraaldev).
+Beta 0.5.7, para Brave y Chrome en escritorio. Hecha por [@spectraaldev](https://x.com/spectraaldev).
 
-[Instalar](#instalar) · [Cómo se usa](#cómo-se-usa) · [Ajustes](#ajustes) · [Límites](#límites) · [Privacidad](#privacidad) · [Notas de la beta](docs/BETA-0.5.0.md#español) · [Licencia](#licencia)
+[Instalar](#instalar) · [Cómo se usa](#cómo-se-usa) · [Ajustes](#ajustes) · [Límites](#límites) · [Privacidad](#privacidad) · [Notas de la beta](docs/BETA-0.5.7.md#español) · [Licencia](#licencia)
 
 ## Qué añade
 
@@ -22,7 +22,7 @@ La tasa divide los guardados entre las impresiones. SpecLens está en español y
 
 Esta beta se carga a mano.
 
-1. Descarga `SpecLens-0.5.0.zip` desde [Releases](../../releases) y descomprímelo en una carpeta que vayas a conservar.
+1. Descarga `SpecLens-0.5.7.zip` desde [Releases](../../releases) y descomprímelo en una carpeta que vayas a conservar.
 2. Abre `brave://extensions` o `chrome://extensions`.
 3. Activa el **Modo de desarrollador**.
 4. Pulsa **Cargar descomprimida** y elige la carpeta que contiene `manifest.json`.

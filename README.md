@@ -6,9 +6,9 @@
 
 SpecLens is a browser extension that shows how many times a post on X was bookmarked. The number sits beside the bookmark icon, and X Analytics gets its own Bookmarks column.
 
-Beta 0.5.0, for Brave and Chrome on desktop. Made by [@spectraaldev](https://x.com/spectraaldev).
+Beta 0.5.7, for Brave and Chrome on desktop. Made by [@spectraaldev](https://x.com/spectraaldev).
 
-[Install](#install) · [Use it](#use-it) · [Settings](#settings) · [Limits](#limits) · [Privacy](#privacy) · [Beta notes](docs/BETA-0.5.0.md) · [License](#license)
+[Install](#install) · [Use it](#use-it) · [Settings](#settings) · [Limits](#limits) · [Privacy](#privacy) · [Beta notes](docs/BETA-0.5.7.md) · [License](#license)
 
 ## What it adds
 
@@ -22,7 +22,7 @@ Bookmark rate is bookmarks divided by impressions. SpecLens is available in Engl
 
 You load this beta by hand.
 
-1. Download `SpecLens-0.5.0.zip` from [Releases](../../releases) and unzip it into a folder you plan to keep.
+1. Download `SpecLens-0.5.7.zip` from [Releases](../../releases) and unzip it into a folder you plan to keep.
 2. Open `brave://extensions` or `chrome://extensions`.
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and pick the folder that contains `manifest.json`.

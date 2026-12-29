@@ -1,17 +1,22 @@
 [data-sgx] .sgx-mark{display:inline-block;width:.8em;height:1.04em;flex:none;background:currentColor;clip-path:polygon(5% 0,95% 0,95% 100%,50% 73%,5% 100%)}
 
 /* Feed: junto a la acción de guardar, con la letra de las cifras de X */
-[data-sgx="count"].sgx-feed{display:inline-flex!important;align-items:center!important;align-self:center!important;flex:0 0 auto;max-width:max-content;box-sizing:border-box;margin-inline:1px 5px;white-space:nowrap;vertical-align:middle;letter-spacing:0;pointer-events:none;transform:translateY(-3px);background:none!important;color:var(--tone,#8b98a5)!important;font:400 13px/18px Arial,sans-serif!important;font-family:var(--face,Arial)!important;font-variant-numeric:tabular-nums!important}
+[data-sgx="count"].sgx-feed{display:inline-flex!important;align-items:center!important;align-self:center!important;flex:0 0 auto;max-width:max-content;box-sizing:border-box;margin-inline:1px 5px;white-space:nowrap;vertical-align:middle;letter-spacing:0;pointer-events:none;transform:translateY(-4px);background:none!important;color:var(--tone,#8b98a5)!important;font:400 13px/18px Arial,sans-serif!important;font-family:var(--face,Arial)!important;font-variant-numeric:tabular-nums!important}
 [data-sgx="count"].sgx-feed .sgx-mark,[data-sgx].sgx-empty .sgx-mark{display:none!important}
 
 /* Analytics: columna anclada al documento */
-[data-sgx-room]{max-width:calc(100% - 108px)!important;width:calc(100% - 108px)!important;align-self:flex-start!important;margin-right:108px!important;box-sizing:border-box!important}
-.sgx-layer[data-sgx]{position:absolute;top:0;left:0;width:0;height:0;z-index:90}
-[data-sgx].sgx-col{position:absolute;display:none;align-items:center;justify-content:center;gap:6px;width:102px;height:22px;font:15px/22px Arial,sans-serif;font-family:var(--face,Arial);font-weight:var(--weight,400);font-variant-numeric:tabular-nums;color:var(--ink);pointer-events:none;white-space:nowrap}
+/* El hueco va dentro de la caja de X: su borde no se parte */
+[data-sgx-room="pad"]{padding-right:calc(var(--sgx-pad,0px) + 108px)!important;box-sizing:border-box!important}
+[data-sgx-room="cells"]>*>tr>:last-child{padding-right:calc(var(--sgx-pad,0px) + 108px)!important;box-sizing:content-box!important}
+[data-sgx-scroll]{width:calc(100% + 108px)!important;max-width:none!important;margin-right:-108px!important;padding-right:108px!important;box-sizing:border-box!important}
+[data-sgx-room="shrink"]{max-width:calc(100% - 108px)!important;width:calc(100% - 108px)!important;align-self:flex-start!important;margin-right:108px!important;box-sizing:border-box!important}
+.sgx-layer[data-sgx]{position:absolute;top:0;left:0;width:0;height:0;overflow:clip;pointer-events:none;z-index:90}
+[data-sgx].sgx-col{position:absolute;display:none;align-items:center;justify-content:center;gap:6px;width:var(--wide,104px);height:22px;font:15px/22px Arial,sans-serif;font-family:var(--face,Arial);font-weight:var(--weight,400);font-variant-numeric:tabular-nums;color:var(--ink);pointer-events:none;white-space:nowrap}
 [data-sgx].sgx-col.sgx-fixed{position:fixed}
 [data-sgx].sgx-col .sgx-mark{font-size:13px}
 [data-sgx].sgx-col.sgx-empty{color:#77848e;font-weight:400}
-[data-sgx].sgx-col:not(.sgx-cut)::after{content:'';position:absolute;left:-2px;right:0;top:var(--edge);height:1px;background:var(--line)}
+[data-sgx].sgx-col:not(.sgx-cut)::after{content:'';position:absolute;left:0;right:0;top:var(--edge);height:1px;background:var(--line)}
+[data-sgx].sgx-bare .sgx-col::after{display:none}
 button[data-sgx="heading"].sgx-col{pointer-events:auto;background:transparent;color:var(--head);border:0;padding:0;cursor:pointer;gap:4px}
 button[data-sgx="heading"]:hover{color:var(--accent)}
 button[data-sgx="heading"]:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:4px}
@@ -40,3 +45,7 @@ dialog.sgx-explorer::backdrop{background:#0b0d0fa6}
 .sgx-explorer small,.sgx-explorer p,.sgx-explorer .sgx-bottom{display:block;color:#a0aba7;font-size:13px;margin:9px 0}
 .sgx-explorer .sgx-bottom{display:flex}
 @media(max-width:560px){.sgx-explorer .sgx-controls{grid-template-columns:1fr}}
+.sgx-explorer .sgx-diag{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.sgx-explorer .sgx-diag:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.sgx-explorer .sgx-report{display:block;width:100%;height:110px;margin-top:8px;padding:8px;box-sizing:border-box;font:11px/1.4 Consolas,monospace;color:inherit;background:transparent;border:1px solid #536471;border-radius:8px;resize:vertical}
+.sgx-explorer .sgx-report[hidden]{display:none}
